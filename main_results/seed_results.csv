@@ -1,0 +1,41 @@
+model,set,seed,auroc
+Logistic regression,internal,0,0.8219384354147224
+Logistic regression,temporal,0,0.7606642613012985
+Logistic regression,internal,1,0.8219384354147224
+Logistic regression,temporal,1,0.7606642613012985
+Logistic regression,internal,2,0.8219384354147224
+Logistic regression,temporal,2,0.7606642613012985
+Logistic regression,internal,3,0.8219384354147224
+Logistic regression,temporal,3,0.7606642613012985
+Logistic regression,internal,4,0.8219384354147224
+Logistic regression,temporal,4,0.7606642613012985
+Random forest,internal,0,0.810474539879453
+Random forest,temporal,0,0.7572846885934266
+Random forest,internal,1,0.8094767641755019
+Random forest,temporal,1,0.7561087223372728
+Random forest,internal,2,0.8108464253387315
+Random forest,temporal,2,0.7584317212906762
+Random forest,internal,3,0.8107650315400969
+Random forest,temporal,3,0.7573142872916161
+Random forest,internal,4,0.8116505399355869
+Random forest,temporal,4,0.7581097938766612
+XGBoost,internal,0,0.8227046597949719
+XGBoost,temporal,0,0.7735426881404668
+XGBoost,internal,1,0.8233038865538846
+XGBoost,temporal,1,0.7739936525758018
+XGBoost,internal,2,0.823121452177635
+XGBoost,temporal,2,0.7737252688742416
+XGBoost,internal,3,0.8232281061206733
+XGBoost,temporal,3,0.7743551557772833
+XGBoost,internal,4,0.8230288316481543
+XGBoost,temporal,4,0.7742547197452251
+TabNet,internal,0,0.7603219265070134
+TabNet,temporal,0,0.7255375905129853
+TabNet,internal,1,0.7757937649543565
+TabNet,temporal,1,0.7147583432577658
+TabNet,internal,2,0.7617673681034544
+TabNet,temporal,2,0.6874821451673141
+TabNet,internal,3,0.7723015499905275
+TabNet,temporal,3,0.7141279575002601
+TabNet,internal,4,0.7737041896756176
+TabNet,temporal,4,0.6953088391357314
