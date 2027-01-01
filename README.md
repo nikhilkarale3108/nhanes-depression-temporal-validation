@@ -20,7 +20,8 @@ The study develops logistic regression, random forest, XGBoost and TabNet models
 | Path | What it holds |
 | --- | --- |
 | `depression_screening_nhanes.ipynb` | Full analysis; downloads the data itself |
-| `main_results/` | Tables, figures, predictions, tuning log, run settings |
+| `main_results/` | Tables, predictions, tuning log, run settings |
+| `figures/`, `make_figures.py` | Published figures and the script that draws them |
 | `activity_sensitivity_results/` | Analysis without the two activity predictors, and related checks |
 | `requirements.txt` | Package versions of the published run |
 
