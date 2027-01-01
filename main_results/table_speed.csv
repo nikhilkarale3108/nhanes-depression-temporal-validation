@@ -1,5 +1,0 @@
-model,CPU ms per 1000 people (median)
-Logistic regression,0.41593700007069856
-Random forest,190.5134840003484
-XGBoost,16.828843999974197
-TabNet,131.00447100032397
