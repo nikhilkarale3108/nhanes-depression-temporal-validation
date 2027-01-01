@@ -1,0 +1,32 @@
+{
+ "quick_test_run": false,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "budget": 15,
+ "folds": 3,
+ "bootstrap": 1000,
+ "max_epochs": 100,
+ "target_sensitivity": 0.8,
+ "thresholds": {
+  "Logistic regression": 0.0654535253564801,
+  "Random forest": 0.0800421400939859,
+  "XGBoost": 0.06240374594926834,
+  "TabNet": 0.05870639905333519
+ },
+ "python": "3.13.18",
+ "gpu": "Tesla T4",
+ "packages": {
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "torch": "2.14.1+cu130",
+  "pytorch-tabnet": "4.1.0",
+  "shap": "0.54.1"
+ }
+}
